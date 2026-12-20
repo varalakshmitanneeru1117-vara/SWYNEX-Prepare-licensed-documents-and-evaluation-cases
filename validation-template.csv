@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Use account settings.,Use account settings.,PASS,First supplied practice record tested
+T02,Missing or empty input,Reject empty input.,No input record provided.,PASS,Empty input test executed
+T03,Constraint violation,Reject record with empty document_id.,Missing required field: document_id,PASS,Synthetic invalid record tested
